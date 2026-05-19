@@ -1,0 +1,10 @@
+tamsayi sayi;
+tamsayi buyuk;
+tamsayi kucuk;
+
+sayi = 10;
+
+eger (sayi > 5)
+    buyuk = 1;
+degilse
+    kucuk = 1;

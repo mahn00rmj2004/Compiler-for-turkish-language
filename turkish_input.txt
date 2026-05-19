@@ -1,0 +1,18 @@
+tamsayi a;
+tamsayi b;
+tamsayi c;
+tamsayi d;
+tamsayi x;
+tamsayi y;
+tamsayi z;
+tamsayi i;
+
+a = b + c * d;
+
+eger(a > b)
+    x = y;
+degilse
+    x = z;
+
+iken(i < 10)
+    i = i + 1;

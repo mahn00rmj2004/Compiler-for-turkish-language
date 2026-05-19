@@ -1,0 +1,18 @@
+# Generated parser/lexer files
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+
+# Build artifacts
+*.o
+*.exe
+a.out
+compiler
+turkish-compiler
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*~
